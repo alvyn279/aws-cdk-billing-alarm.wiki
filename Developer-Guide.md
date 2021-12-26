@@ -4,4 +4,11 @@ This CDK library is slightly special. It holds an app used to test the construct
 Commands:
 - `nom run build`, builds the test application defined under `test`
 - `npm run cdk ls`, get the stack name
-- `nom run cdk deploy TestBillingAlarmStack>
+- `npm run cdk deploy TestBillingAlarmStack
+
+
+### Releasing a version to package managers
+
+- PR & merge
+- `git tag <tag name/version>`
+- `git push origin <tag name/version>`
