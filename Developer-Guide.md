@@ -2,5 +2,6 @@
 This CDK library is slightly special. It holds an app used to test the construct in the `test` directory.
 
 Commands:
-- `npm run cdk ls`, builds the test application under `test`
+- `nom run build`, builds the test application defined under `test`
+- `npm run cdk ls`, get the stack name
 - `nom run cdk deploy TestBillingAlarmStack>
